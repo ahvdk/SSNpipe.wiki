@@ -1,1 +1,1 @@
-SSNpipe wiki
+Viborg, A. & Brumer, H. SSNpipe: a GUI to Simplify the Generation of Sequence Similarity Networks, to be published
