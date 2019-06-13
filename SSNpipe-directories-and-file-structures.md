@@ -8,8 +8,8 @@ The main results folder, named with a date-time stamp  (YYYYMMDD_HHMMSS). Create
 •	Every run in SSNpipe, even if no errors or warnings occur, generates an error log file with a corresponding date-time stamp.
 
 ### 1.1.3 MASTER.txt file
-•	The MASTER.txt file is a modified BLASTP output file created during 2.1: “Create SSNs”.
-•	It can be used to speed-up the refinement of SSNs during 2.2: “Refine SSNs”.
+* The MASTER.txt file is a modified BLASTP output file created during 2.1: “Create SSNs”.
+* It can be used to speed-up the refinement of SSNs during 2.2: “Refine SSNs”.
 
 ### 1.1.4 NodeTable_ff.txt file
 •	This files contains translation from the SSNpipe generated numerical IDs to the original sequence headers (Labels).
