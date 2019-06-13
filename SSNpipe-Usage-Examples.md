@@ -1,4 +1,4 @@
-The examples provided here use a sequence dataset included in the SSNpipe directory/examples/clanB.fasta. The dataset contain 278 biochemically characterized proteins from Glycoside Hydrolase Family 7 (GH7, 74 sequences) and Glycoside Hydrolase Family 16 (GH16, 204 sequences), which shares a common ancestor and constitutes clan B (1) in the Carbohydrate Active Enzymes database (2).
+The examples provided here use a sequence dataset included in the SSNpipe directory/examples/clanB.fasta. The dataset contain 278 biochemically characterized proteins from Glycoside Hydrolase Family 7 (GH7, 74 sequences) and Glycoside Hydrolase Family 16 (GH16, 204 sequences), which shares a common ancestor and constitutes clan B in the Carbohydrate Active Enzymes database.
 
 ## “Create SSNs” 
 …from sequences in a FASTA file.
