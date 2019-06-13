@@ -3,9 +3,9 @@ The following visualization examples requires that Cytoscape is installed as wel
 ## Visualize networks from “Create SSNs” or “Refine SSNs”
 This visualization example requires that you have files created from: 2. SSNpipe Usage Examples.
 
-1.	File > Import > Networks from File… > Select the file NETWORK_cs_ev_0_.txt in the networks subfolder > Open > OK.
-2.	File > Import > Table from File… > Select the file NodeTable_cs.txt in the results folder > Open > OK.
-3.	File > Import > Table from File… > Select the file Analysis_5_Info.txt in the analysis subfolder > Open > OK.
+1. File > Import > Networks from File… > Select the file NETWORK_cs_ev_0_.txt in the networks subfolder > Open > OK.
+2. File > Import > Table from File… > Select the file NodeTable_cs.txt in the results folder > Open > OK.
+3. File > Import > Table from File… > Select the file Analysis_5_Info.txt in the analysis subfolder > Open > OK.
 
 Now, a network and associated information is imported into Cytoscape. To style the network according to the imported files from SSNPipe:
 
