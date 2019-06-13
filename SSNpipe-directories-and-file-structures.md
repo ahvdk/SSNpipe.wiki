@@ -1,4 +1,3 @@
-# 1. SSNpipe directories and file structures
 ## 1.1 Main results directory
 The main results folder, named with a date-time stamp  (YYYYMMDD_HHMMSS). Created when the user runs:  2.1: “Create SSNs”.
 
@@ -7,7 +6,6 @@ The main results folder, named with a date-time stamp  (YYYYMMDD_HHMMSS). Create
 
 ### 1.1.2 Error file
 •	Every run in SSNpipe, even if no errors or warnings occur, generates an error log file with a corresponding date-time stamp.
-•	In case of unexpected errors or troubles with SSNpipe, please send this file, as well as the log file to ssnpipe@ahv.dk for technical help or bug reporting.
 
 ### 1.1.3 MASTER.txt file
 •	The MASTER.txt file is a modified BLASTP output file created during 2.1: “Create SSNs”.
